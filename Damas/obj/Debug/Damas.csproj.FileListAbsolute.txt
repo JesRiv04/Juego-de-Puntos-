@@ -1,0 +1,41 @@
+C:\Users\user_19\source\repos\Damas\Damas\bin\Debug\Damas.exe.config
+C:\Users\user_19\source\repos\Damas\Damas\bin\Debug\Damas.exe
+C:\Users\user_19\source\repos\Damas\Damas\bin\Debug\Damas.pdb
+C:\Users\user_19\source\repos\Damas\Damas\obj\Debug\Damas.csproj.AssemblyReference.cache
+C:\Users\user_19\source\repos\Damas\Damas\obj\Debug\Damas.Properties.Resources.resources
+C:\Users\user_19\source\repos\Damas\Damas\obj\Debug\Damas.csproj.GenerateResource.cache
+C:\Users\user_19\source\repos\Damas\Damas\obj\Debug\Damas.csproj.CoreCompileInputs.cache
+C:\Users\user_19\source\repos\Damas\Damas\obj\Debug\Damas.exe
+C:\Users\user_19\source\repos\Damas\Damas\obj\Debug\Damas.pdb
+C:\Users\user_19\source\repos\Damas\Damas\obj\Debug\Damas.Form1.resources
+C:\Users\jesus\source\repos\Damas\Damas\bin\Debug\Damas.exe.config
+C:\Users\jesus\source\repos\Damas\Damas\bin\Debug\Damas.exe
+C:\Users\jesus\source\repos\Damas\Damas\bin\Debug\Damas.pdb
+C:\Users\jesus\source\repos\Damas\Damas\obj\Debug\Damas.csproj.AssemblyReference.cache
+C:\Users\jesus\source\repos\Damas\Damas\obj\Debug\Damas.Form1.resources
+C:\Users\jesus\source\repos\Damas\Damas\obj\Debug\Damas.Properties.Resources.resources
+C:\Users\jesus\source\repos\Damas\Damas\obj\Debug\Damas.csproj.GenerateResource.cache
+C:\Users\jesus\source\repos\Damas\Damas\obj\Debug\Damas.csproj.CoreCompileInputs.cache
+C:\Users\jesus\source\repos\Damas\Damas\obj\Debug\Damas.exe
+C:\Users\jesus\source\repos\Damas\Damas\obj\Debug\Damas.pdb
+C:\Users\user_18\source\repos\damas\Damas\bin\Debug\Damas.exe.config
+C:\Users\user_18\source\repos\damas\Damas\bin\Debug\Damas.exe
+C:\Users\user_18\source\repos\damas\Damas\bin\Debug\Damas.pdb
+C:\Users\user_18\source\repos\damas\Damas\obj\Debug\Damas.csproj.AssemblyReference.cache
+C:\Users\user_18\source\repos\damas\Damas\obj\Debug\Damas.Form1.resources
+C:\Users\user_18\source\repos\damas\Damas\obj\Debug\Damas.Properties.Resources.resources
+C:\Users\user_18\source\repos\damas\Damas\obj\Debug\Damas.csproj.GenerateResource.cache
+C:\Users\user_18\source\repos\damas\Damas\obj\Debug\Damas.csproj.CoreCompileInputs.cache
+C:\Users\user_18\source\repos\damas\Damas\obj\Debug\Damas.exe
+C:\Users\user_18\source\repos\damas\Damas\obj\Debug\Damas.pdb
+D:\Semestre 4\Programacion\Damas\Damas\bin\Debug\Damas.exe.config
+D:\Semestre 4\Programacion\Damas\Damas\bin\Debug\Damas.exe
+D:\Semestre 4\Programacion\Damas\Damas\bin\Debug\Damas.pdb
+D:\Semestre 4\Programacion\Damas\Damas\obj\Debug\Damas.csproj.AssemblyReference.cache
+D:\Semestre 4\Programacion\Damas\Damas\obj\Debug\Damas.exe.config
+D:\Semestre 4\Programacion\Damas\Damas\obj\Debug\Damas.Form1.resources
+D:\Semestre 4\Programacion\Damas\Damas\obj\Debug\Damas.Properties.Resources.resources
+D:\Semestre 4\Programacion\Damas\Damas\obj\Debug\Damas.csproj.GenerateResource.cache
+D:\Semestre 4\Programacion\Damas\Damas\obj\Debug\Damas.csproj.CoreCompileInputs.cache
+D:\Semestre 4\Programacion\Damas\Damas\obj\Debug\Damas.exe
+D:\Semestre 4\Programacion\Damas\Damas\obj\Debug\Damas.pdb
